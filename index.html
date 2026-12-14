@@ -282,10 +282,23 @@
       display: inline-block; flex: 0 0 auto; width: 44px; aspect-ratio: 1;
       border-radius: 50%; background-image: var(--obituary-badge-image);
       background-position: center; background-repeat: no-repeat;
-      background-size: cover; box-shadow: 0 5px 14px rgba(38,38,28,.10);
+      background-size: cover; box-shadow: none;
       vertical-align: middle;
     }
     .obituary-badge-small { width: 34px; }
+    .obituary-create-symbol {
+      overflow: hidden;
+      border: 0;
+      border-radius: 50%;
+      background: #000000;
+    }
+    .obituary-create-symbol .obituary-badge-small {
+      width: 28px;
+      height: 28px;
+      display: block;
+      border-radius: 50%;
+      box-shadow: none;
+    }
     .obituary-badge-preview { width: 58px; }
     .reaction-icon-small { width: 9px; }
     .reaction-icon-large { width: 17px; }
@@ -915,6 +928,12 @@
       background: #000000;
       border: 1px solid #111111;
     }
+    .create-launcher .obituary-create-symbol {
+      background: #000000;
+      border: 0;
+      border-radius: 50%;
+      overflow: hidden;
+    }
     .post { border-color: #dcb536; box-shadow: 0 12px 32px rgba(0,0,0,.08); }
     .post-actions, .group-row, .system-state { border-top-color: #dfb82f; }
     .post-action, .feed-tab { color: #111111; }
@@ -1431,7 +1450,7 @@
             <span class="tool-plus" aria-hidden="true">＋</span>
           </button>
           <button type="button" data-open-obituary aria-label="Thêm hoặc tạo Cáo phó">
-            <span class="create-symbol"><span class="obituary-badge-icon obituary-badge-small" aria-hidden="true"></span></span>
+            <span class="create-symbol obituary-create-symbol"><span class="obituary-badge-icon obituary-badge-small" aria-hidden="true"></span></span>
             <span><strong>Tạo cáo phó</strong><small>Bài thông báo chính thức · mẫu</small></span>
             <span class="tool-plus" aria-hidden="true">＋</span>
           </button>
