@@ -16,7 +16,7 @@ Nút **＋ Thêm nhân vật** mở form demo cho tên, vai trò, ngày sinh/m�
 
 Trong góc trên avatar có nút **＋** duy nhất liên kết đến form thêm nhân vật; nó không đặt trên logo thương hiệu. Bên cạnh tên tài khoản có switch vai trò mô phỏng **Người thường / Developer**. Chỉ trạng thái Developer mới thấy nút “Chỉnh trang · Developer” và hộp chỉnh tiêu đề, giới thiệu, ẩn/hiện mốc và tên/ngày của hồ sơ. Đây chỉ là mô phỏng giao diện: không có phân quyền/backend/xác thực/lưu bền vững thật.
 
-Ba công cụ tạo chính trong thanh — **Tưởng nhớ**, **Tạo cáo phó** và **Tạo tin buồn** — đều có dấu **＋** vàng ở mép phải giữa của thẻ. Nhấn toàn thẻ hoặc dấu cộng đều mở đúng luồng tương ứng; bố cục mobile giữ dấu cộng bên phải và có nhãn aria rõ ràng.
+Ba công cụ tạo chính trong thanh — **Tưởng nhớ**, **Tạo cáo phó** và **Tạo tin buồn** — đều có dấu **＋** vàng ở mép phải giữa của thẻ. Nhấn toàn thẻ hoặc dấu cộng đều mở đúng luồng tương ứng; bố cục mobile giữ dấu cộng bên phải và có nhãn aria rõ ràng. Mọi dấu cộng được căn bằng flex/grid trong khung tròn, không phụ thuộc baseline của ký tự.
 
 Trên viewport điện thoại, header ẩn ngôn ngữ/trạng thái phụ để ưu tiên vai trò và avatar, thanh điều hướng dưới cùng có nhanh lối tới Bảng tin, Anh Linh, Thêm nhân vật, Vai trò, Sửa trang và Quản trị. Cửa sổ form cuộn tối đa theo chiều cao màn hình, có thanh hành động dính đáy để thao tác bằng chạm; switch Vai trò mô phỏng Developer mới hiển thị nút Sửa trang. Địa chỉ `127.0.0.1:8765` chỉ truy cập được trên máy đang chạy preview và không mở được trực tiếp từ điện thoại khác.
 

@@ -81,8 +81,10 @@
       left: 50%;
       width: 24px;
       height: 24px;
-      display: grid;
-      place-items: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
       transform: translateX(-50%);
       border: 2px solid #ffffff;
       border-radius: 50%;
@@ -91,6 +93,8 @@
       font-size: 15px;
       font-weight: 900;
       line-height: 1;
+      font-family: "Segoe UI", "Segoe UI Variable", Arial, sans-serif;
+      text-align: center;
       box-shadow: 0 4px 12px rgba(0,0,0,.16);
       cursor: pointer;
     }
@@ -247,6 +251,20 @@
     .button-quiet { padding: 8px 11px; border: 1px solid var(--line); border-radius: 8px; background: white; font-size: 10px; cursor: pointer; }
     .toast { position: fixed; z-index: 5; right: 22px; bottom: 20px; max-width: 310px; padding: 12px 15px; border: 1px solid #e7dcc1; border-radius: 10px; background: #fffdf6; color: #635637; box-shadow: var(--shadow); font-size: 10px; }
     .mobile-nav { display: none; }
+    .mobile-nav #mobileAddHero span:first-child {
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      border: 1px solid #111111;
+      border-radius: 50%;
+      background: #edc42e;
+      color: #111111;
+      font: 900 14px/1 "Segoe UI", "Segoe UI Variable", Arial, sans-serif;
+      text-align: center;
+    }
     .empty-state { padding: 30px 16px; border: 1px dashed #ded8c9; border-radius: 12px; color: var(--muted); text-align: center; font-size: 11px; line-height: 1.7; }
     .reaction-icon {
       display: inline-block; flex: 0 0 auto; width: 13px; aspect-ratio: 606 / 948;
@@ -385,8 +403,10 @@
       right: 10px;
       width: 26px;
       height: 26px;
-      display: grid;
-      place-items: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
       transform: translateY(-50%);
       border: 1px solid #111111;
       border-radius: 50%;
@@ -395,6 +415,8 @@
       font-size: 16px;
       font-weight: 900;
       line-height: 1;
+      font-family: "Segoe UI", "Segoe UI Variable", Arial, sans-serif;
+      text-align: center;
     }
     .flow-grid { display: grid; grid-template-columns: minmax(0, 1fr) 138px; gap: 13px; }
     .field-label { display: block; margin: 10px 0 5px; color: #62562f; font-size: 9px; font-weight: 700; }
@@ -1027,6 +1049,10 @@
     .add-hero-button {
       flex: 0 0 auto;
       min-height: 38px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
       padding: 8px 12px;
       border: 1px solid #d9aa18;
       border-radius: 10px;
@@ -1036,6 +1062,20 @@
       font-weight: 800;
       cursor: pointer;
       box-shadow: 0 7px 16px rgba(0,0,0,.10);
+    }
+    .add-hero-plus {
+      width: 22px;
+      height: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      border: 1px solid #111111;
+      border-radius: 50%;
+      background: #ffffff;
+      color: #111111;
+      font: 900 15px/1 "Segoe UI", "Segoe UI Variable", Arial, sans-serif;
+      text-align: center;
     }
     .edit-hero-page-button {
       min-height: 38px;
@@ -1451,7 +1491,7 @@
             </div>
             <div class="heroes-actions">
               <button type="button" class="edit-hero-page-button" id="editHeroPageButton" hidden>Chỉnh trang · Developer</button>
-              <button type="button" class="add-hero-button" id="addHeroButton">＋ Thêm nhân vật</button>
+              <button type="button" class="add-hero-button" id="addHeroButton" aria-label="＋ Thêm nhân vật"><span class="add-hero-plus" aria-hidden="true">＋</span><span>Thêm nhân vật</span></button>
             </div>
           </div>
           <p>Trang chuyên biệt ghi nhận nhân vật lịch sử và truyền thuyết, tách biệt với cáo phó, hồ sơ cá nhân và dòng tưởng niệm dành cho người thân. Ngày mất được ghi theo nguồn công khai; trường hợp chưa thống nhất sẽ được nêu rõ thay vì suy đoán.</p>
