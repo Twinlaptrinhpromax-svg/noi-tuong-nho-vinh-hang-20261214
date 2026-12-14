@@ -395,6 +395,18 @@
       width: 28px; height: 28px; flex: 0 0 28px; display: grid; place-items: center;
       border-radius: 8px; background: var(--gold-pale); font-size: 14px;
     }
+    .story-create-symbol {
+      overflow: hidden;
+      border: 1px solid #111111;
+      background: #000000;
+    }
+    .story-create-symbol img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      object-position: center;
+    }
     .create-launcher strong { display: block; font-size: 10px; line-height: 1.25; }
     .create-launcher small { display: block; margin-top: 3px; color: var(--muted); font-size: 8px; line-height: 1.35; }
     .tool-plus {
@@ -899,6 +911,10 @@
       border-color: #dfb82f;
     }
     .create-launcher strong, .create-launcher small { color: #111111; }
+    .create-launcher .story-create-symbol {
+      background: #000000;
+      border: 1px solid #111111;
+    }
     .post { border-color: #dcb536; box-shadow: 0 12px 32px rgba(0,0,0,.08); }
     .post-actions, .group-row, .system-state { border-top-color: #dfb82f; }
     .post-action, .feed-tab { color: #111111; }
@@ -1405,7 +1421,7 @@
       <div class="feed-panel" id="feedPanel">
         <div class="create-launcher" aria-label="Các luồng tạo nội dung">
           <button type="button" data-open-story aria-label="Thêm hoặc tạo Tin buồn">
-            <span class="create-symbol"><span class="lotus-icon lotus-icon-large" aria-hidden="true"></span></span>
+            <span class="create-symbol story-create-symbol"><img src="tin-buon-lotus.png" alt="Hoa sen cho mục Tin buồn"></span>
             <span><strong>Tạo tin buồn</strong><small>Ảnh/video dọc · bản xem trước</small></span>
             <span class="tool-plus" aria-hidden="true">＋</span>
           </button>
